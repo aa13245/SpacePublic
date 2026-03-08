@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: babec4d2eb6565f4b8e884f6a1da2d6b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - chunkRendererPrefab: {fileID: 7629236949056835900, guid: 127b34d63499bbf4b9b807c463f2387b, type: 3}
+  - mantle: {instanceID: 0}
+  - terrainCompute: {fileID: 7200000, guid: 37454af68a741ca4d96b5ef4dbbe98fe, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
